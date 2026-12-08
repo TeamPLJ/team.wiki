@@ -6,6 +6,7 @@
 
 - [[팀 프로젝트 안내|팀-프로젝트-안내]] - NC AI 커스텀 AI 서비스 개발자 양성과정
 - [[기획 정리|기획-정리]] — Open Agentic Web Challenge 출품 제안 (v3, 12/4)
+- [[기록 쓰는 법|기록-쓰는-법]] — 회의 시간, 회의록·주간보고·작업 카드 쓰는 곳과 규칙
 
 ## 공모전 (Open Agentic Web Challenge)
 
@@ -22,4 +23,4 @@
 
 ## 다른 곳
 
-- 회의록·주간보고·작업: [Team PLJ 보드](https://github.com/orgs/TeamPLJ/projects/1)
+- 회의록·주간보고·작업: [Team PLJ 보드](https://github.com/orgs/TeamPLJ/projects/1) (쓰는 법은 [[기록 쓰는 법|기록-쓰는-법]])
