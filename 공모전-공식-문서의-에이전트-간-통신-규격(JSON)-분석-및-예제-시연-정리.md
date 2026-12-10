@@ -309,3 +309,10 @@ flowchart TD
 | 잘못된 설정 파일을 넣었을 때 멈추는지 (공식 점검 7) | 시험하지 않음 |
 | 같은 설정 안의 비서끼리 부르기 (공식 점검 3) | 예제 사이트가 모두 비서 1개짜리 |
 | https 주소로 공개했을 때 동작 (공식 점검 1) | 내 컴퓨터 주소로만 시연 |
+
+## 출처
+
+- [Minimum Viable Specification for a Worldwide Agentic Web (MVP 0.3)](https://github.com/cognizant-ai-labs/agentic-web/blob/main/docs/worldwide_agentic_web_mvp_spec.md)
+- [cognizant-ai-labs/agentic-web](https://github.com/cognizant-ai-labs/agentic-web)
+- [agentify-website 예제 프로그램](https://github.com/cognizant-ai-labs/agentic-web/tree/main/skills/agentify-website)
+- [예제 사이트](https://github.com/cognizant-ai-labs/agentic-web/tree/main/examples)
