@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><foreignObject x="0" y="0" width="1920" height="1080"><div xmlns="http://www.w3.org/1999/xhtml"><style>html,body{margin:0;padding:0;width:1920px;height:1080px;overflow:hidden;}section{width:1920px;height:1080px;box-sizing:border-box;margin:0;}:root {
+  --ink: #141A2A;
+  --paper: #F6F4EF;
+  --accent: #B9420E;
+  --accent-dark: #F2A065;
+  --muted: #4A5263;
+  --muted-dark: #C9D1E0;
+  --line: #D9D4C7;
+  --card: #ECE8DE;
+}
+section {
+  padding: 128px;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: 'Noto Sans KR', Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+section.dark { background: var(--ink); color: var(--paper); }
+.eyebrow {
+  font-size: 28px; font-weight: 700; letter-spacing: 0.08em;
+  color: var(--accent); margin: 0 0 20px 0;
+  font-family: 'JetBrains Mono', 'Courier New', monospace;
+}
+.dark .eyebrow { color: var(--accent-dark); }
+h1 { font-size: 104px; font-weight: 900; line-height: 1.15; margin: 0; }
+h2 { font-size: 64px; font-weight: 900; line-height: 1.2; margin: 0 0 56px 0; }
+h3 { font-size: 40px; font-weight: 700; line-height: 1.3; margin: 0 0 12px 0; }
+.lines { display: flex; flex-direction: column; gap: 56px; flex: 1; justify-content: center; padding-bottom: 64px; }
+.lines p { font-size: 48px; line-height: 1.45; margin: 0; color: var(--muted); font-weight: 500; }
+.lines p b { color: var(--ink); font-weight: 700; }
+.dark .lines p { color: var(--muted-dark); }
+.dark .lines p b { color: var(--paper); }
+.who {
+  font-family: 'JetBrains Mono', 'Courier New', monospace; font-size: 24px; font-weight: 600;
+  color: var(--accent); margin-right: 20px;
+}
+.dark .who { color: var(--accent-dark); }
+.sub { font-size: 40px; color: var(--muted); margin: 40px 0 0 0; line-height: 1.4; }
+.dark .sub { color: var(--muted-dark); }
+.meta { font-size: 24px; color: var(--muted); margin: 0; position: absolute; left: 128px; bottom: 96px; width: 1664px; }
+.dark .meta { color: var(--muted-dark); }
+code, .mono { font-family: 'JetBrains Mono', 'Courier New', monospace; }
+.lines code { font-size: 40px; color: var(--accent); font-weight: 600; }
+
+/* goal flow */
+.flow { display: flex; align-items: stretch; gap: 0; margin: auto 0; }
+.flow .step { flex: 1; background: var(--card); padding: 64px 56px; border-radius: 24px; }
+.flow .step h3 { font-size: 48px; margin-bottom: 24px; }
+.flow .step.mid { background: var(--ink); color: var(--paper); }
+.flow .step p { font-size: 36px; line-height: 1.45; margin: 0; color: var(--muted); }
+.flow .step.mid p { color: var(--muted-dark); }
+.flow .step .tag { font-family: 'JetBrains Mono', 'Courier New', monospace; font-size: 24px; font-weight: 600; color: var(--accent); margin: 0 0 16px 0; }
+.flow .step.mid .tag { color: var(--accent-dark); }
+.flow .arrow { width: 96px; display: flex; align-items: center; justify-content: center; }
+.flow .arrow p { font-size: 56px; color: var(--accent); margin: 0; font-weight: 700; }
+
+/* big numbers */
+.stats { display: flex; gap: 64px; margin: auto 0; }
+.stat { flex: 1; border-top: 6px solid var(--ink); padding-top: 32px; }
+.stat .num { font-size: 160px; font-weight: 900; line-height: 1; margin: 0 0 24px 0; color: var(--ink); }
+.stat .num.warn { color: var(--accent); }
+.stat .cap { font-size: 40px; line-height: 1.45; color: var(--muted); margin: 0; }
+
+/* table */
+table.cmp { border-collapse: collapse; width: 100%; font-size: 44px; margin: auto 0; }
+table.cmp th { text-align: left; font-size: 28px; color: var(--muted); font-weight: 700; padding: 0 24px 20px 0; border-bottom: 3px solid var(--ink); }
+table.cmp td { padding: 44px 24px 44px 0; border-bottom: 2px solid var(--line); line-height: 1.35; color: var(--muted); }
+table.cmp td.k { font-weight: 700; color: var(--ink); width: 300px; }
+table.cmp td.new { color: var(--ink); font-weight: 700; }
+
+/* media */
+.shot { display: flex; gap: 64px; align-items: flex-start; flex: 1; }
+.shot img { border-radius: 12px; background: #FFFFFF; object-fit: contain; border: 2px solid var(--line); }
+.shot .side { flex: 1; }
+.shot .side p { font-size: 40px; line-height: 1.5; color: var(--muted); margin: 0 0 32px 0; }
+.shot .side p b { color: var(--ink); }
+.photos { display: flex; gap: 40px; margin-top: auto; }
+.photos .ph { flex: 1; }
+.photos img { width: 528px; height: 296px; object-fit: cover; border-radius: 12px; }
+.photos p { font-size: 32px; margin: 20px 0 0 0; color: var(--muted-dark); }
+.photos p b { color: var(--paper); font-family: 'JetBrains Mono', 'Courier New', monospace; }
+.caption { font-size: 40px; line-height: 1.5; color: var(--muted-dark); margin: 72px 0 auto 0; }
+/* 글꼴: 이 SVG는 외부 파일을 불러오지 않으므로 시스템 글꼴로 표시됩니다. */</style><section id="verify">
+<p class="eyebrow">11 · 검증 방법</p>
+<h2>통과 기준을 먼저 정하고, 공식 구현과 대조했다</h2>
+<table class="cmp">
+<tr><th></th><th>미리 정한 기준</th><th>실제 결과 (사진 11장)</th></tr>
+<tr><td class="k">PDQ 해시</td><td>공식 구현과 같은 비트</td><td class="new">0비트 차이, 통과</td></tr>
+<tr><td class="k">SSCD 지문</td><td>코사인 0.999 이상</td><td class="new">최저 0.9998, 통과</td></tr>
+<tr><td class="k">식별값</td><td>코사인 0.99 이상</td><td class="new">최저 0.99994, 통과</td></tr>
+</table>
+
+</section>
+</div></foreignObject></svg>
