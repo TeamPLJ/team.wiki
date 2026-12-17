@@ -5,18 +5,18 @@
 ### [날짜별 작업보고](https://github.com/TeamPLJ/team/wiki/%EC%9E%91%EC%97%85%EB%B3%B4%EA%B3%A0)
 ### [회의록](https://github.com/TeamPLJ/team/issues?q=is%3Aissue%20label%3A%ED%9A%8C%EC%9D%98%EB%A1%9D) · [주간보고](https://github.com/TeamPLJ/team/issues?q=is%3Aissue%20label%3A%EC%A3%BC%EA%B0%84%EB%B3%B4%EA%B3%A0)
 
-**팀 공통**
+## 팀 공통
 
-- [프로젝트 안내](https://github.com/TeamPLJ/team/wiki/%ED%8C%80-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%95%88%EB%82%B4) · [전체 일정](https://github.com/TeamPLJ/team/wiki/%EC%9D%BC%EC%A0%95)
-- [기록 쓰는 법](https://github.com/TeamPLJ/team/wiki/%EA%B8%B0%EB%A1%9D-%EC%93%B0%EB%8A%94-%EB%B2%95)
+### [프로젝트 안내](https://github.com/TeamPLJ/team/wiki/%ED%8C%80-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%95%88%EB%82%B4) · [전체 일정](https://github.com/TeamPLJ/team/wiki/%EC%9D%BC%EC%A0%95)
+### [기록 쓰는 법](https://github.com/TeamPLJ/team/wiki/%EA%B8%B0%EB%A1%9D-%EC%93%B0%EB%8A%94-%EB%B2%95)
 
-**진행 프로젝트**
+## 진행 프로젝트
 
-- [공모전 위키](https://github.com/TeamPLJ/open-agentic-web-challenge/wiki) · [코드](https://github.com/TeamPLJ/open-agentic-web-challenge)
-- [SAASKR 게임](https://github.com/TeamPLJ/saaskr-game)
+### [공모전 위키](https://github.com/TeamPLJ/open-agentic-web-challenge/wiki) · [코드](https://github.com/TeamPLJ/open-agentic-web-challenge)
+### [SAASKR 게임](https://github.com/TeamPLJ/saaskr-game)
 
-**실사용 · 수익화**
+## 실사용 · 수익화
 
-- [박람회 조사](https://github.com/TeamPLJ/team/wiki/%EC%A0%84%EA%B5%AD-%EB%B0%95%EB%9E%8C%ED%9A%8C-%EB%B6%80%EC%8A%A4%C2%B7%ED%94%BC%EC%B9%98-%EB%A3%A8%ED%8A%B8) · [시연 기획](https://github.com/TeamPLJ/team/wiki/%EB%B0%95%EB%9E%8C%ED%9A%8C%EB%B3%84-%EC%97%B0%EA%B3%84-%EC%8B%9C%EC%97%B0-%EA%B8%B0%ED%9A%8D-%EB%B0%8F-%EC%97%AD%EB%9F%89-%EC%96%B4%ED%95%84-%EC%A0%95%EB%A6%AC-%EB%B3%B4%EA%B3%A0%EC%84%9C)
-- [서비스 후보](https://github.com/TeamPLJ/team/wiki/%EB%B0%95%EB%9E%8C%ED%9A%8C%EC%97%90%EC%84%9C-%EC%8B%9C%ED%97%98%ED%95%A0-AI-%EC%84%9C%EB%B9%84%EC%8A%A4-%ED%9B%84%EB%B3%B4) · [건축·리빙](https://github.com/TeamPLJ/team/wiki/%EA%B1%B4%EC%B6%95%C2%B7%EB%A6%AC%EB%B9%99-%EC%A2%85%ED%95%A9%EC%A0%84-%EC%B6%9C%ED%92%88-AI-%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B2%80%ED%86%A0%EC%95%88)
-- [수익화 방향](https://github.com/TeamPLJ/team/wiki/%EC%88%98%EC%9D%B5-%ED%8A%B8%EB%9E%99-%EB%AA%A9%ED%91%9C-%EC%84%A4%EC%A0%95%EC%9D%84-%EC%9C%84%ED%95%9C-%EB%B0%A9%EB%B2%95%EB%A1%A0-%EB%85%BC%EC%9D%98)
+### [박람회 조사](https://github.com/TeamPLJ/team/wiki/%EC%A0%84%EA%B5%AD-%EB%B0%95%EB%9E%8C%ED%9A%8C-%EB%B6%80%EC%8A%A4%C2%B7%ED%94%BC%EC%B9%98-%EB%A3%A8%ED%8A%B8) · [시연 기획](https://github.com/TeamPLJ/team/wiki/%EB%B0%95%EB%9E%8C%ED%9A%8C%EB%B3%84-%EC%97%B0%EA%B3%84-%EC%8B%9C%EC%97%B0-%EA%B8%B0%ED%9A%8D-%EB%B0%8F-%EC%97%AD%EB%9F%89-%EC%96%B4%ED%95%84-%EC%A0%95%EB%A6%AC-%EB%B3%B4%EA%B3%A0%EC%84%9C)
+### [서비스 후보](https://github.com/TeamPLJ/team/wiki/%EB%B0%95%EB%9E%8C%ED%9A%8C%EC%97%90%EC%84%9C-%EC%8B%9C%ED%97%98%ED%95%A0-AI-%EC%84%9C%EB%B9%84%EC%8A%A4-%ED%9B%84%EB%B3%B4) · [건축·리빙](https://github.com/TeamPLJ/team/wiki/%EA%B1%B4%EC%B6%95%C2%B7%EB%A6%AC%EB%B9%99-%EC%A2%85%ED%95%A9%EC%A0%84-%EC%B6%9C%ED%92%88-AI-%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B2%80%ED%86%A0%EC%95%88)
+### [수익화 방향](https://github.com/TeamPLJ/team/wiki/%EC%88%98%EC%9D%B5-%ED%8A%B8%EB%9E%99-%EB%AA%A9%ED%91%9C-%EC%84%A4%EC%A0%95%EC%9D%84-%EC%9C%84%ED%95%9C-%EB%B0%A9%EB%B2%95%EB%A1%A0-%EB%85%BC%EC%9D%98)
