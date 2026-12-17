@@ -1,9 +1,9 @@
-**[Team PLJ 홈](https://github.com/TeamPLJ/team/wiki)** · [팀 보드](https://github.com/orgs/TeamPLJ/projects/1)
+## [Team PLJ 홈](https://github.com/TeamPLJ/team/wiki) · [팀 보드](https://github.com/orgs/TeamPLJ/projects/1)
 
-**활동 기록**
+## 활동 기록
 
-- [날짜별 작업보고](https://github.com/TeamPLJ/team/wiki/%EC%9E%91%EC%97%85%EB%B3%B4%EA%B3%A0)
-- [회의록](https://github.com/TeamPLJ/team/issues?q=is%3Aissue%20label%3A%ED%9A%8C%EC%9D%98%EB%A1%9D) · [주간보고](https://github.com/TeamPLJ/team/issues?q=is%3Aissue%20label%3A%EC%A3%BC%EA%B0%84%EB%B3%B4%EA%B3%A0)
+### [날짜별 작업보고](https://github.com/TeamPLJ/team/wiki/%EC%9E%91%EC%97%85%EB%B3%B4%EA%B3%A0)
+### [회의록](https://github.com/TeamPLJ/team/issues?q=is%3Aissue%20label%3A%ED%9A%8C%EC%9D%98%EB%A1%9D) · [주간보고](https://github.com/TeamPLJ/team/issues?q=is%3Aissue%20label%3A%EC%A3%BC%EA%B0%84%EB%B3%B4%EA%B3%A0)
 
 **팀 공통**
 
