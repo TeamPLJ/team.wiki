@@ -10,7 +10,7 @@
 
 ## 진행 프로젝트
 
-| 프로젝트 | 자료 | 코드 |
+| 프로젝트 | 자료 | 저장소와 공유본 |
 |---|---|---|
 | Open Agentic Web Challenge | [공모전 위키](https://github.com/TeamPLJ/open-agentic-web-challenge/wiki) · [구조도](https://github.com/TeamPLJ/open-agentic-web-challenge/wiki/%ED%94%BC%ED%95%B4-%EC%9C%A0%ED%98%95%EB%B3%84-%ED%86%B5%ED%95%A9-%EC%A0%91%EC%88%98%EC%99%80-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-%EC%8B%A4%ED%96%89-%EC%84%A4%EA%B3%84) · [작업 명세](https://github.com/TeamPLJ/open-agentic-web-challenge/wiki/%ED%86%B5%ED%95%A9-%EC%A0%91%EC%88%98-%EC%84%B8%EB%B6%80-%EB%AA%85%EC%84%B8) | [저장소](https://github.com/TeamPLJ/open-agentic-web-challenge) · [HTML 설계 브랜치](https://github.com/TeamPLJ/open-agentic-web-challenge/tree/sbleeedu1-ai/service-design/docs/service-design) |
 | SAASKR Game | [게임 제작 회의록](https://github.com/TeamPLJ/team/issues/25) | [게임 저장소](https://github.com/TeamPLJ/saaskr-game) |
