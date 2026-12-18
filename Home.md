@@ -13,7 +13,7 @@
 | 프로젝트 | 자료 | 저장소와 공유본 |
 |---|---|---|
 | Open Agentic Web Challenge | [공모전 위키](https://github.com/TeamPLJ/open-agentic-web-challenge/wiki) · [구조도](https://github.com/TeamPLJ/open-agentic-web-challenge/wiki/%ED%94%BC%ED%95%B4-%EC%9C%A0%ED%98%95%EB%B3%84-%ED%86%B5%ED%95%A9-%EC%A0%91%EC%88%98%EC%99%80-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-%EC%8B%A4%ED%96%89-%EC%84%A4%EA%B3%84) · [작업 명세](https://github.com/TeamPLJ/open-agentic-web-challenge/wiki/%ED%86%B5%ED%95%A9-%EC%A0%91%EC%88%98-%EC%84%B8%EB%B6%80-%EB%AA%85%EC%84%B8) | [저장소](https://github.com/TeamPLJ/open-agentic-web-challenge) · [HTML 설계 브랜치](https://github.com/TeamPLJ/open-agentic-web-challenge/tree/sbleeedu1-ai/service-design/docs/service-design) |
-| SAASKR Game | [게임 제작 회의록](https://github.com/TeamPLJ/team/issues/25) | [게임 저장소](https://github.com/TeamPLJ/saaskr-game) |
+| SAASKR Game · ROOT DEFENSE | [게임 위키](https://github.com/TeamPLJ/saaskr-game/wiki) · [초기 기획서](https://github.com/TeamPLJ/saaskr-game/wiki/IDEA-01-ROOT-DEFENSE) · [제작 과정](https://github.com/TeamPLJ/saaskr-game/wiki/%EC%A0%9C%EC%9E%91-%EA%B3%BC%EC%A0%95) · [시연과 개선](https://github.com/TeamPLJ/saaskr-game/wiki/%EC%8B%9C%EC%97%B0%EA%B3%BC-%EA%B0%9C%EC%84%A0) | [저장소](https://github.com/TeamPLJ/saaskr-game) · [게임 파일](https://github.com/TeamPLJ/saaskr-game/blob/main/index.html) · [출품 기록](https://github.com/TeamPLJ/saaskr-game/wiki/%EC%B6%9C%ED%92%88-%EA%B8%B0%EB%A1%9D) |
 
 ## 실사용 트랙 · 박람회
 

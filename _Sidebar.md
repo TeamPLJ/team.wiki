@@ -10,11 +10,16 @@
 ### [프로젝트 안내](https://github.com/TeamPLJ/team/wiki/%ED%8C%80-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%95%88%EB%82%B4) · [전체 일정](https://github.com/TeamPLJ/team/wiki/%EC%9D%BC%EC%A0%95)
 ### [기록 쓰는 법](https://github.com/TeamPLJ/team/wiki/%EA%B8%B0%EB%A1%9D-%EC%93%B0%EB%8A%94-%EB%B2%95)
 
-## 진행 프로젝트
+## Open Agentic Web Challenge
 
 ### [공모전 위키](https://github.com/TeamPLJ/open-agentic-web-challenge/wiki) · [저장소](https://github.com/TeamPLJ/open-agentic-web-challenge)
 ### [구조도](https://github.com/TeamPLJ/open-agentic-web-challenge/wiki/%ED%94%BC%ED%95%B4-%EC%9C%A0%ED%98%95%EB%B3%84-%ED%86%B5%ED%95%A9-%EC%A0%91%EC%88%98%EC%99%80-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-%EC%8B%A4%ED%96%89-%EC%84%A4%EA%B3%84) · [작업 명세](https://github.com/TeamPLJ/open-agentic-web-challenge/wiki/%ED%86%B5%ED%95%A9-%EC%A0%91%EC%88%98-%EC%84%B8%EB%B6%80-%EB%AA%85%EC%84%B8) · [HTML 설계](https://github.com/TeamPLJ/open-agentic-web-challenge/tree/sbleeedu1-ai/service-design/docs/service-design)
-### [SAASKR 게임](https://github.com/TeamPLJ/saaskr-game)
+
+## SAASKR Game
+
+### [게임 위키](https://github.com/TeamPLJ/saaskr-game/wiki) · [저장소](https://github.com/TeamPLJ/saaskr-game) · [작업 보드](https://github.com/orgs/TeamPLJ/projects/3)
+### [기획서](https://github.com/TeamPLJ/saaskr-game/wiki/IDEA-01-ROOT-DEFENSE) · [제작 과정](https://github.com/TeamPLJ/saaskr-game/wiki/%EC%A0%9C%EC%9E%91-%EA%B3%BC%EC%A0%95)
+### [시연과 개선](https://github.com/TeamPLJ/saaskr-game/wiki/%EC%8B%9C%EC%97%B0%EA%B3%BC-%EA%B0%9C%EC%84%A0) · [출품 기록](https://github.com/TeamPLJ/saaskr-game/wiki/%EC%B6%9C%ED%92%88-%EA%B8%B0%EB%A1%9D)
 
 ## 실사용 · 수익화
 
